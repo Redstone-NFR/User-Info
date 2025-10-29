@@ -1,0 +1,42 @@
+.card {
+  border: 1px solid #e5e7eb;
+  padding: 16px;
+  border-radius: 8px;
+  width: 300px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.384);
+  background: #0808b46e;
+}
+
+.card:hover {
+  cursor: progress;
+}
+
+.name {
+  margin: 0 0 8px 0;
+}
+
+.detail {
+  margin: 4px 0;
+  color: black;
+}
+
+.actions {
+  margin-top: 10px;
+}
+
+.button {
+  padding: 6px 10px;
+  border: none;
+  background: #860ca552;
+  color: rgb(0, 0, 0);
+  border-radius: 6px;
+  font-family: sans-serif;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.button:hover {
+  background: #860ca5c4;
+  cursor: wait;
+  opacity: 0.8;
+}

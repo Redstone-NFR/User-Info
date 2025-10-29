@@ -1,0 +1,27 @@
+body {
+  background: rgb(99, 96, 96);
+}
+
+@font-face {
+  font-family: F1;
+  src: url(../Font/BitcountGridSingle_Cursive-Bold.ttf);
+}
+
+.app-container {
+  font-family: F1, sans-serif;
+  font-size: 20px;
+  padding: 24px;
+  min-height: 100vh;
+  background: rgb(99, 96, 96);
+}
+
+.cards {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+h1 {
+  margin: 0;
+  color: #0f172a;
+}
